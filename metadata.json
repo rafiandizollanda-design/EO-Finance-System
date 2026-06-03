@@ -1,0 +1,6 @@
+{
+  "name": "EO Finance System",
+  "description": "Sistem keuangan modern untuk Event Organizer & Festival Musik dengan OCR nota, manajemen budget, approval finance, monitoring cashflow realtime, dan export LPJ otomatis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
